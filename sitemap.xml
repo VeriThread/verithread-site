@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- GitHub Pages URL; replace after custom domain approval. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://verithread.github.io/verithread-site/</loc></url>
-<url><loc>https://verithread.github.io/verithread-site/posts/five-arbitrage-routes-killed/</loc></url>
-<url><loc>https://verithread.github.io/verithread-site/about/</loc></url>
-<url><loc>https://verithread.github.io/verithread-site/tools/</loc></url>
+<url><loc>https://verithread.github.io/verithread-site/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://verithread.github.io/verithread-site/receipts/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://verithread.github.io/verithread-site/posts/five-arbitrage-routes-killed/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://verithread.github.io/verithread-site/tools/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://verithread.github.io/verithread-site/radar/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://verithread.github.io/verithread-site/about/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://verithread.github.io/verithread-site/disclosure/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://verithread.github.io/verithread-site/privacy/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://verithread.github.io/verithread-site/corrections/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://verithread.github.io/verithread-site/thread/</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>
