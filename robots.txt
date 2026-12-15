@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://verithread.github.io/verithread-site/sitemap.xml
